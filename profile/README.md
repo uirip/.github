@@ -12,7 +12,7 @@ handle inspection, capture, and verification.
 |-----------|-------------|---------|
 | **[webprobe](https://github.com/uirip/webprobe)** | Inspect component structure, design tokens, layout patterns | `npm i webprobe` |
 | **[webdiff](https://github.com/uirip/webdiff)** | Pixel-accurate visual comparison and regression testing | `pip install webdiff` |
-| **[uirip](https://github.com/uirip/uirip)** | Pipeline overview, docs, comparisons, guides | `npm i -g uirip` |
+| **[uirip](https://github.com/uirip/uirip)** | CLI — reverse engineer any website | `npm i -g uirip` |
 
 ### Links
 
