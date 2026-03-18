@@ -10,8 +10,7 @@ handle inspection, capture, and verification.
 
 | Repository | What It Does | Install |
 |-----------|-------------|---------|
-| **[webprobe](https://github.com/uirip/webprobe)** | Inspect component structure, design tokens, layout patterns | `npm i webprobe` |
-| **[webdiff](https://github.com/uirip/webdiff)** | Pixel-accurate visual comparison and regression testing | `pip install webdiff` |
+| **[websnap](https://github.com/uirip/websnap)** | Modern HTTrack alternative - download entire websites, including JavaScript-rendered SPAs, for offline use. | `npm i webprobe` |
 | **[uirip](https://github.com/uirip/uirip)** | CLI — reverse engineer any website | `npm i -g uirip` |
 
 ### Links
